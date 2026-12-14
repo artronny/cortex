@@ -686,6 +686,19 @@ body.sz-tiny .led-top {
   white-space: nowrap;
 }
 
+.status-credit,
+.credit-link {
+  color: var(--lime);
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-credit:hover,
+.credit-link:hover {
+  text-decoration: underline;
+}
+
 /* Tiny Floating Toast */
 .tiny-toast {
   position: fixed;

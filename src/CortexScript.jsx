@@ -27,7 +27,7 @@
         win.spacing = 6;
         win.margins = 12;
 
-        win.add("statictext", undefined, "Cortex 2.0.0 — Quick Deck");
+        win.add("statictext", undefined, "Cortex 2.0.0 · by artronny (artronny.vercel.app)");
         var status = win.add("statictext", undefined, "Ready");
 
         function run(label, fn) {

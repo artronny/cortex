@@ -864,8 +864,17 @@
       var ver = String(raw).slice(5);
       hostEl.textContent = "host " + ver + (BRIDGE.isAE ? " · After Effects" : " · Preview Mode");
     } else {
-      hostEl.textContent = "host not loaded · by 8bitbrain";
+      hostEl.textContent = "host not loaded · by artronny (artronny.vercel.app)";
     }
+  });
+
+  document.querySelectorAll(".credit-link").forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      if (typeof window.__adobe_cep__ !== "undefined" && typeof window.__adobe_cep__.openURLInDefaultBrowser === "function") {
+        e.preventDefault();
+        window.__adobe_cep__.openURLInDefaultBrowser("https://artronny.vercel.app");
+      }
+    });
   });
 
   // Boot
