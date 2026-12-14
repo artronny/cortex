@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cortex 2.0.0 — After Effects Timeline Deck</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="sz-normal" data-size="md" data-edit="0">
+  <div class="cortex-shell" id="cortexShell">
+    <!-- Top Header -->
+    <header class="top">
+      <div class="top-left">
+        <span class="brand-mark" id="brandMark"></span>
+        <span class="wordmark" id="wordmark">Cortex</span>
+        <span class="led led-top" id="led-top" title="Status"></span>
+      </div>
+      <div class="top-right">
+        <button type="button" class="icon-key" id="key-edit" title="Edit layout" aria-label="Edit layout"></button>
+        <button type="button" class="icon-key" id="key-settings" title="Settings" aria-label="Settings"></button>
+      </div>
+    </header>
+
+    <!-- Scrollable Tactile Deck -->
+    <main class="deck" id="deck">
+      <div class="cols" id="deckCols">
+        <div class="col col-l" id="colL">
+          <!-- 1. TIME -->
+          <section class="sec" id="sec-time" data-sec="time">
+            <button type="button" class="sec-head" data-toggle="time" aria-expanded="true">
+              <span class="sec-chev"></span>
+              <span class="sec-title">TIME</span>
+              <span class="sec-rule"></span>
+            </button>
+            <div class="sec-body">
+              <div class="tile-grid" id="grid-time"></div>
+            </div>
+          </section>
+
+          <!-- 2. TRANSFORM -->
+          <section class="sec" id="sec-transform" data-sec="transform">
+            <button type="button" class="sec-head" data-toggle="transform" aria-expanded="true">
+              <span class="sec-chev"></span>
+              <span class="sec-title">TRANSFORM</span>
+              <span class="sec-sub" id="altModeHint">click anchor · alt align</span>
+              <span class="sec-rule"></span>
+            </button>
+            <div class="sec-body">
+              <div class="transform-row">
+                <div class="anchor-bed" id="anchor-bed" role="group" aria-label="Anchor & Align 3x3 Grid"></div>
+                <div class="tile-grid grid-2x2" id="grid-transform"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col col-r" id="colR">
+          <!-- 3. LAYERS -->
+          <section class="sec" id="sec-layers" data-sec="layers">
+            <button type="button" class="sec-head" data-toggle="layers" aria-expanded="true">
+              <span class="sec-chev"></span>
+              <span class="sec-title">LAYERS</span>
+              <span class="sec-rule"></span>
+            </button>
+            <div class="sec-body">
+              <div class="tile-grid" id="grid-layers"></div>
+            </div>
+          </section>
+
+          <!-- 5. TOOLS -->
+          <section class="sec" id="sec-tools" data-sec="tools">
+            <button type="button" class="sec-head" data-toggle="tools" aria-expanded="false">
+              <span class="sec-chev"></span>
+              <span class="sec-title">TOOLS</span>
+              <span class="sec-rule"></span>
+            </button>
+            <div class="sec-body">
+              <div class="rename-row">
+                <input type="text" id="rename-pattern" class="rename-input" placeholder="name_##" maxlength="24" aria-label="Batch rename pattern" />
+                <button type="button" class="tile tile-rename" id="btn-rename" title="Batch rename selected layers (# = padded counter)">
+                  <span class="tile-ic" id="ic-rename"></span>
+                  <span class="tile-lbl">rename</span>
+                </button>
+              </div>
+              <div class="tile-grid" id="grid-tools"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- 4. LABELS (Full-width bottom bar) -->
+      <section class="sec" id="sec-labels" data-sec="labels">
+        <button type="button" class="sec-head" data-toggle="labels" aria-expanded="true">
+          <span class="sec-chev"></span>
+          <span class="sec-title">LABELS</span>
+          <span class="sec-rule"></span>
+        </button>
+        <div class="sec-body">
+          <div class="labels-wrap">
+            <div class="swatches-grid" id="swatches-grid"></div>
+            <button type="button" class="swatch-none" id="swatch-none" title="No label (0)" aria-label="No label"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Status Bar -->
+    <footer class="status" id="statusBar" role="contentinfo">
+      <span class="led lit" id="led"></span>
+      <span class="status-msg" id="status-msg">ready</span>
+      <span class="status-ctx" id="status-ctx">Preview comp, 2 sel</span>
+    </footer>
+
+    <!-- Tiny-mode Floating Toast -->
+    <div class="tiny-toast" id="tiny-toast" aria-live="polite"></div>
+
+    <!-- Scrim + Slide-Up Sheets -->
+    <div class="scrim" id="scrim" hidden></div>
+
+    <!-- Settings Sheet -->
+    <section class="sheet" id="sheet-settings" hidden aria-label="Settings">
+      <div class="sheet-head">
+        <span class="sheet-title">settings</span>
+        <button type="button" class="icon-key sheet-close" data-close-sheet="sheet-settings" aria-label="Close settings"></button>
+      </div>
+
+      <div class="sheet-group">
+        <span class="sheet-lbl">density</span>
+        <div class="seg-3" id="density-seg">
+          <button type="button" class="seg-opt" data-density="sm">compact</button>
+          <button type="button" class="seg-opt active" data-density="md">default</button>
+          <button type="button" class="seg-opt" data-density="lg">large</button>
+        </div>
+      </div>
+
+      <div class="sheet-group">
+        <span class="sheet-lbl">sections</span>
+        <div class="switch-list" id="sec-switches"></div>
+      </div>
+
+      <div class="sheet-group sheet-row">
+        <span class="sheet-lbl">layout</span>
+        <button type="button" class="sheet-btn" id="btn-reset-layout">reset layout</button>
+      </div>
+
+      <div class="sheet-about">
+        <div class="about-left">
+          <span class="about-mark" id="aboutMark"></span>
+          <div>
+            <div class="about-ver">Cortex 2.0.0</div>
+            <div class="about-host" id="aboutHost">host 2.0.0 · After Effects</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Tile Picker Sheet -->
+    <section class="sheet" id="sheet-custom" hidden aria-label="Add Custom Tile">
+      <div class="sheet-head">
+        <span class="sheet-title" id="custom-sheet-title">add to time</span>
+        <button type="button" class="icon-key sheet-close" data-close-sheet="sheet-custom" aria-label="Close picker"></button>
+      </div>
+
+      <div class="sheet-group">
+        <input type="text" id="custom-name" class="rename-input" maxlength="10" placeholder="in" aria-label="Custom tile label" />
+      </div>
+
+      <div class="picker-grid" id="custom-picker"></div>
+      <div class="custom-opts" id="custom-opts"></div>
+
+      <div class="sheet-actions">
+        <button type="button" class="sheet-btn" id="btn-custom-cancel">cancel</button>
+        <button type="button" class="sheet-btn btn-lime" id="btn-custom-add">
+          <span class="btn-ic" id="ic-custom-check"></span>
+          <span>add</span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <script src="csinterface.js"></script>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "extendscript-debug",
+      "request": "launch",
+      "name": "Run Cortex in After Effects",
+      "script": "${workspaceFolder}/src/CortexScript.jsx",
+      "hostAppSpecifier": "aftereffects"
+    }
+  ]
+}
