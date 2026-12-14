@@ -1,37 +1,55 @@
-# Cortex 2.0.0 — After Effects Timeline & Layer Utility Deck (`.zxp`)
+# Cortex v2.0.0 — Free Download (After Effects `.ZXP` Extension)
 
-*"Every timeline chore. One click."* — Complete Adobe After Effects CEP extension (`Window > Extensions > Cortex`) with **5 hardware-style collapsible sections** (`TIME`, `TRANSFORM`, `LAYERS`, `LABELS`, `TOOLS`), **60+ one-click actions**, **Edit Mode** (drag-and-drop tile reordering, hide/show, custom tile creator), and **Settings**, packaged as a digitally signed `.zxp` for **Windows & macOS**.
+**Free Download Cortex for Adobe After Effects (Windows & macOS)** — *"Every timeline chore. One click."* A tactile one-click After Effects extension with **60+ timeline, anchor point, layer, label, and utility actions**.
+
+| Extension | Free Download (`.zxp`) | Compatible With |
+| :--- | :--- | :--- |
+| **Cortex v2.0.0** | [**⬇️ Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
+| **AppleFX v1.2.5** *(Companion FX)* | [**⬇️ Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
+
+> 🌐 **Official Download Page:** https://artronny.github.io/cortex/  
+> 📦 **All Releases:** https://github.com/artronny/cortex/releases/latest
 
 ---
 
-## Install via ZXPInstaller (Windows & Mac)
+## How to Install Cortex Free (Windows & Mac)
 
-1. Download **`Cortex.zxp`**: 👉 **[Download Cortex.zxp](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp)** *(or [from repo](https://github.com/artronny/cortex/raw/main/Cortex.zxp))*.
+1. Click [**Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) above.
 2. Open **[ZXPInstaller](https://zxpinstaller.com/)** or **[aescripts + aeplugins ZXP/UXP Installer](https://aescripts.com/learn/zxp-installer/)**.
-3. Drag & drop **`Cortex.zxp`** onto the installer window.
+3. **Drag & Drop `Cortex.zxp`** into the installer window.
 4. Restart **Adobe After Effects** and open:
-   > **`Window > Extensions > Cortex`**
+   **`Window > Extensions > Cortex`**
 
-*(Alternative 1-Click Windows Install without ZXPInstaller: double-click **`install-windows.bat`**.)*
-
----
-
-## Five Sections
-
-- **TIME (8 tiles):** `in`, `out`, `trim in`, `trim out`, `split`, `freeze`, `trim wa`, `set wa`
-- **TRANSFORM (3×3 Anchor/Alt-Align Bed + 2×2 grid):** 9-point non-shifting Anchor Point bed (`Alt/Option + Click` aligns 2D layers to Comp!), `precomp`, `center`, `fit`, `fill`
-- **LAYERS (8 tiles):** `null` (smart parented null), `adjust`, `solid`, `bg`, `text`, `shape`, `camera`, `light`
-- **LABELS (17 swatches):** All 16 After Effects label colors + `No label`
-- **TOOLS (Batch Rename + 7 utilities):** Pattern batch rename (`name_##`), `stretch`, `match`, `replace`, `save`, `clean` (2-step `"sure?"` unused footage/empty folder cleaner), `sequence`, `reverse`
+*(One-click Windows alternative: download the repo ZIP and double-click `install-windows.bat`.)*
 
 ---
 
-## Commands
+## What's Included in Cortex Free Download (5 Sections, 60+ Actions)
+
+- **TIME (8 Actions):** `in`, `out`, `trim in`, `trim out`, `split`, `freeze` (freeze frame), `trim wa`, `set wa` (work area to selection).
+- **TRANSFORM (3×3 Anchor / Alt-Align Bed + 4 Actions):** Move anchor point to any corner/edge/center without shifting the layer (`Alt / Option + Click` aligns 2D layers to Comp), plus `precomp`, `center`, `fit`, and `fill`.
+- **LAYERS (8 Actions):** `null` (smart parented null), `adjust`, `solid`, `bg` (bottom black solid), `text`, `shape`, `camera`, `light`.
+- **LABELS (17 Swatches):** All 16 After Effects label colors + `No label` in one click.
+- **TOOLS (Batch Rename + 7 Utilities):** Pattern batch rename (`name_##`), `stretch`, `match` size, `replace` source, `save` frame PNG, `clean` (unused footage & empty folders), `sequence` layers, `reverse` layer order.
+- **Edit Mode & Custom Tiles:** Drag-and-drop reorder tiles, hide/show buttons, or add custom tiles.
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+- **Is Cortex ZXP safe and free?** Yes — `Cortex.zxp` is 100% free to download and digitally signed for ZXPInstaller on Windows and macOS.
+- **Which After Effects versions are supported?** Adobe After Effects CC 2018 – 2026+ on Windows 10/11 and macOS (Intel & Apple Silicon).
+- **Want the companion animation extension?** [**Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) (`Window > Extensions > AppleFX`).
+
+<details>
+<summary>Developer Build & Source Commands (Optional)</summary>
 
 ```bash
-npm install          # Install dev dependencies (zxp-sign-cmd)
-npm run ui           # Preview UI at http://localhost:4174
-npm run zxp          # Build & cryptographically verify Cortex.zxp
-npm run deploy       # Deploy unpacked extension to local CEP folder
-npm test             # Run 0–100% automated ES3, CEP, CEF & ZXP test suite
+npm install
+npm run ui       # Local UI preview at http://localhost:4174
+npm run zxp      # Build & sign Cortex.zxp
+npm run deploy   # Deploy unpacked extension to local CEP folder
+npm test         # Run 12 automated ES3, CEP & ZXP tests
 ```
+
+</details>
