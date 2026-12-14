@@ -1,6 +1,6 @@
 # Cortex v2.0.0 — Free Download (After Effects `.ZXP` Extension)
 
-**Free Download Cortex for Adobe After Effects (Windows & macOS)** — *"Every timeline chore. One click."* A tactile one-click After Effects extension with **60+ timeline, anchor point, layer, label, and utility actions**.
+**Created by [artronny](https://artronny.vercel.app)** · **Free Download Cortex for Adobe After Effects (Windows & macOS)** — *"Every timeline chore. One click."* A tactile one-click After Effects extension with **60+ timeline, anchor point, layer, label, and utility actions**.
 
 | Extension | Free Download (`.zxp`) | Compatible With |
 | :--- | :--- | :--- |
@@ -40,6 +40,12 @@
 - **Is Cortex ZXP safe and free?** Yes — `Cortex.zxp` is 100% free to download and digitally signed for ZXPInstaller on Windows and macOS.
 - **Which After Effects versions are supported?** Adobe After Effects CC 2018 – 2026+ on Windows 10/11 and macOS (Intel & Apple Silicon).
 - **Want the companion animation extension?** [**Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) (`Window > Extensions > AppleFX`).
+
+---
+
+## Credits
+
+Created & maintained by **[artronny](https://artronny.vercel.app)** — Visit **[artronny.vercel.app](https://artronny.vercel.app)** for more tools, extensions, and creative work.
 
 <details>
 <summary>Developer Build & Source Commands (Optional)</summary>
